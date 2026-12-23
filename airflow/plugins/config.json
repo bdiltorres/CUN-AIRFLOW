@@ -1,0 +1,8 @@
+{
+  "repositories": [
+    "pandas-dev/pandas",
+    "microsoft/vscode",
+    "bdiltorres/cun-pv"
+  ],
+  "initial_lookback_days": 1
+}

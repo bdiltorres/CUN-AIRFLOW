@@ -1,0 +1,6 @@
+{
+  "repositories": [
+    "bdiltorres/cun-pv"
+  ],
+  "initial_lookback_days": 30
+}

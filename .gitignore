@@ -1,0 +1,24 @@
+# Entorno y secretos
+.env
+airflow/.env
+oauth_client.json
+**/oauth_client.json
+token.json
+**/token.json
+config/*.json
+airflow/config/*.json
+!config/config.example.json
+!airflow/config/config.example.json
+
+# Datos, estados y logs locales
+data/
+airflow/data/
+state/
+airflow/state/
+logs/
+airflow/logs/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
